@@ -1,6 +1,6 @@
 # Turing Machine Simulator
  
-A one-tape, one-track, two-way infinite tape, deterministic Turing Machine simulator written in C++.
+A one-tape, one-track, two-way infinite tape, deterministic Turing Machine simulator written in C++. This was the sole project from my Theory of Computation II class in the spring semester. After going through the basics of TMs, special TMs and undecidability, we were given the project brief and allowed to use any language of our choosing, I chose to do this in C++ as that's what I'm most comfortable in for now.
  
 ## Features
  
